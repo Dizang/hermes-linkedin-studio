@@ -19,13 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-This package is a derivative of three MIT-licensed upstream skill packs. Their
-copyright notices and full MIT texts are reproduced in THIRD_PARTY.md, which is
-the authority for attribution:
-
-  - workinsiders/claude-skills
-  - Jakeschincariol/linkedin-agent-skill
-  - gehtalexey/sourcing-sabra

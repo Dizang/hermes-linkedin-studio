@@ -1,6 +1,8 @@
-# Sources, Licences, and Build Decisions
+# Sources, licences, and build decisions
 
-`linkedin-studio` is compiled strictly from three MIT-licensed upstream Agent Skills repositories in `reuse-set/`, adapted to resolve security-review findings (`scan1-report.md`, `scan2-reuse-set.md`) and align with `AGY-BRIEF.md` and `SPEC.md`.
+This plugin is a derivative work, compiled strictly from three MIT-licensed upstream Agent Skills repositories, adapted to resolve security-review findings and to resolve the contradictions between the packs. It is itself released under the MIT licence in `LICENSE`; the upstream copyright notices and full MIT texts are reproduced in section 4 below.
+
+File names used below that are not in this repository (`reuse-set/`, `scan1-report.md`, `scan2-reuse-set.md`, `AGY-BRIEF.md`, `SPEC.md`) are build-workspace artifacts: the reviewed upstream copy, the two security reports, and the build brief and spec. They are named so the provenance of every section stays checkable against the build record.
 
 ---
 
@@ -24,14 +26,16 @@
 | `references/outreach.md` | `Jakeschincariol/linkedin-agent-skill`: `skills/li-dm`, `skills/li-inbox`, `skills/li-reply`; `workinsiders/claude-skills`: `packs/agency-recruiting-pack` (`candidate-outreach`, `client-bd-outreach`), `packs/agency-desk-pack` (`candidate-reply-handler`), `packs/recruiter-outreach-pack` (`reason-to-write`, `outreach-message-check`, `follow-up-tracker`), `packs/cold-email-pack` (`candidate-cold-email-sequence`, `cold-email-reply-handler`, `cold-email-compliance-check`, `mpc-email-campaign`), `packs/agency-growth-pack` (`fee-objection-replies`); `gehtalexey/sourcing-sabra`: `skills/outreach-writer` (work-only verifiable hooks, clean company names, react-or-ask rule, 3-example batch review ONLY) | Merged and hardened |
 | `references/content.md` | `Jakeschincariol/linkedin-agent-skill`: `skills/li-post`, `skills/li-carousel`, `skills/li-comment`, `skills/li-repurpose`, `skills/li-plan`, `skills/li-audit`; `workinsiders/claude-skills`: `packs/recruiter-outreach-pack` (`recruiter-voice-guide`) | Merged and adapted |
 | `references/humanize.md` | `Jakeschincariol/linkedin-agent-skill`: `skills/li-human/SKILL.md`, `README.md`; `workinsiders/claude-skills`: `packs/recruiter-outreach-pack` (`recruiter-voice-guide` AI-tell list); `scan2-reuse-set.md` Finding 8 (`detect.py` exit-code contract) | Adapted and documented |
-| `references/gates.md` | `workinsiders/claude-skills`: `README.md`, `ai-hiring-policy`, `boolean-xray-sourcing`, `hiring-scorecard`, `hiring-debrief`, `cold-email-compliance-check`; `Jakeschincariol/linkedin-agent-skill`: `README.md`, `li-post`, `li-dm`, `li-comment`, `li-human`; `gehtalexey/sourcing-sabra`: `pipeline-strategist`; `scan2-reuse-set.md` Findings 1–11 | Consolidated refusals |
-| `references/data-handling.md` | `workinsiders/claude-skills`: `ai-hiring-policy`, `cold-email-compliance-check`, `lead-list-builder`, `profiles/agency-profile.md`, `profiles/company-profile.md`; `gehtalexey/sourcing-sabra`: `README.md`; `scan2-reuse-set.md` Findings 2, 9, 10, 11 | New consolidation |
+| `references/rules.md` (gates section) | `workinsiders/claude-skills`: `README.md`, `ai-hiring-policy`, `boolean-xray-sourcing`, `hiring-scorecard`, `hiring-debrief`, `cold-email-compliance-check`; `Jakeschincariol/linkedin-agent-skill`: `README.md`, `li-post`, `li-dm`, `li-comment`, `li-human`; `gehtalexey/sourcing-sabra`: `pipeline-strategist`; `scan2-reuse-set.md` Findings 1–11 | Consolidated refusals |
+| `references/rules.md` (data-handling section, merged) | `workinsiders/claude-skills`: `ai-hiring-policy`, `cold-email-compliance-check`, `lead-list-builder`, `profiles/agency-profile.md`, `profiles/company-profile.md`; `gehtalexey/sourcing-sabra`: `README.md`; `scan2-reuse-set.md` Findings 2, 9, 10, 11 | New consolidation |
 | `scripts/humanize.py` | `Jakeschincariol/linkedin-agent-skill/skills/li-human/humanize.py` | **Verbatim byte-copy** |
 | `scripts/detect.py` | `Jakeschincariol/linkedin-agent-skill/skills/li-human/detect.py` | **Verbatim byte-copy** |
 | `scripts/slop.json` | `Jakeschincariol/linkedin-agent-skill/skills/li-human/slop.json` | **Verbatim byte-copy** |
 | `scripts/hooks.json` | `Jakeschincariol/linkedin-agent-skill/skills/li-post/hooks.json` | **Verbatim byte-copy** |
 | `profiles/voice.md` | `Jakeschincariol/linkedin-agent-skill/templates/voice.md`; `workinsiders/claude-skills` (`recruiter-voice-guide`) | Blank `[FILL: ...]` template |
 | `profiles/company.md` | `workinsiders/claude-skills/profiles/company-profile.md`, `profiles/agency-profile.md` | Blank `[FILL: ...]` template |
+| `references/current-guidance.md` | New in this package. Every figure is cited to a page read on 13 Dec 2026: LinkedIn help pages as compiled by outboundli, the European Commission AI Act Service Desk timeline, and a DirectEmployers compliance bulletin on Colorado SB 26-189 | New research pass, no upstream text |
+| `tools.py`, `schemas.py`, `__init__.py`, `plugin.yaml`, `tests/` | New in this package | New code; wraps the two verbatim scripts |
 
 ---
 
