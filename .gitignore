@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# filled profile copies hold real desk facts; the repo ships blanks only
+skills/linkedin-studio/profiles/voice.local.md
+skills/linkedin-studio/profiles/company.local.md
+
+# working drafts and pasted candidate material never belong in the repo
+draft.txt
+clean.txt

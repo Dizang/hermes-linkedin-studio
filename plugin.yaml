@@ -1,0 +1,28 @@
+name: linkedin-studio
+label: LinkedIn Studio
+version: "1.0.0"
+manifest_version: 2
+api_version: 1
+kind: standalone
+description: "Recruiter LinkedIn desk: role briefs, sourcing strings, outreach, evidence screening, interview kits, inbox triage, closing messages, and humanized feed content. Nothing sends, nothing is invented, and no candidate ever gets an automated verdict or score. Every output is a copy-paste block; prose passes a local humanizer gate."
+author: "Izlah, Hermes Agent, Apogee"
+license: MIT
+platforms: [windows, macos, linux]
+tags: [recruiting, linkedin, hiring, sourcing, outreach, writing, humanizer, hr]
+config_schema:
+  invite_char_limit:
+    type: int
+    default: 200
+    description: "Hard ceiling on a LinkedIn connection-note draft, in characters. LinkedIn's own limit is 200 on every plan; raise only if the platform changes, and record the source in references/current-guidance.md."
+  inmail_char_limit:
+    type: int
+    default: 1900
+    description: "Hard ceiling on an InMail body draft, in characters. 1,900 is the Recruiter and Sales Navigator cap, 2,000 on Premium; the default is the tighter of the two."
+  detect_pass_floor:
+    type: int
+    default: 55
+    description: "Minimum score any single humanizer check needs before a draft can be called PASS. The detector's own rule is 55; lowering it hides a signal rather than fixing the prose."
+provides_tools:
+  - linkedin_humanize
+  - linkedin_message_check
+provides_hooks: []
