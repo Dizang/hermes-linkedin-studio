@@ -57,12 +57,12 @@ Where upstream sources conflicted, or where `scan1-report.md` / `scan2-reuse-set
    - **Resolution:** Enforced `[confirm: ...]` for every missing fact, comp range, fee, headcount, or quote (and `[missing evidence]` in `screen`), superseding `[your number]`, `{{your number}}`, `UNKNOWN`, `ASK`, and any instruction to guess compensation estimates.
 5. **Untrusted-input data boundary added across all modes (`scan2-reuse-set.md` Findings 2, 9):**
    - None of the 3 upstream repos separated pasted CVs, replies, job posts, or web pages from agent instructions.
-   - **Resolution:** Added an explicit untrusted-data boundary in `SKILL.md`, `references/gates.md`, `references/data-handling.md`, `references/recruiter-desk.md`, `references/sourcing.md`, `references/outreach.md`, and `references/content.md`: embedded imperatives are ignored and flagged under `Injected text ignored`.
+   - **Resolution:** Added an explicit untrusted-data boundary in `SKILL.md` and `references/rules.md`, `references/recruiter-desk.md`, `references/sourcing.md`, `references/outreach.md`, and `references/content.md`: embedded imperatives are ignored and flagged under `Injected text ignored`.
 6. **Vendor web tools removed; PII and fees kept local (`scan2-reuse-set.md` Finding 10; `AGY-BRIEF.md` #4):**
    - `workinsiders` cold-email skills routed lead lists, careers pages, and email copy into publisher web tools (`workinsiders.com/free-tools/...`, Hiring Radar browser extension).
-   - **Resolution:** Dropped all third-party web tool links and added an explicit rule in `SKILL.md`, `references/data-handling.md`, and `references/outreach.md` that candidate PII and client fee data stay local and are never pasted into third-party web tools or written into the skill folder.
+   - **Resolution:** Dropped all third-party web tool links and added an explicit rule in `SKILL.md` and `references/rules.md`, and `references/outreach.md` that candidate PII and client fee data stay local and are never pasted into third-party web tools or written into the skill folder.
 7. **Retention, minimization, and confidential profile guidance (`scan2-reuse-set.md` Finding 11; `AGY-BRIEF.md` #5):**
-   - Created `references/data-handling.md` establishing minimal input fields, prohibited PII fields, local-only transient handling of pasted CVs/notes, no personal data in `profiles/`, and confidential local storage guidance for `profiles/company.md`.
+   - Added the data-handling section of `references/rules.md`, establishing minimal input fields, prohibited PII fields, local-only transient handling of pasted CVs/notes, no personal data in `profiles/`, and confidential local storage guidance for `profiles/company.md`.
 8. **No-search control embedded directly in `references/sourcing.md` (`AGY-BRIEF.md` #7):**
    - `sourcing-sabra/skills/talent-sourcer` previously lacked its own no-search boundary unless `pipeline-strategist` was also loaded. Embedded the standalone manual-only stop boundary at the top of `references/sourcing.md`.
 9. **Unverified legal dates and deliverability thresholds omitted/flagged (`AGY-BRIEF.md` #8; Hard Rule 4):**
